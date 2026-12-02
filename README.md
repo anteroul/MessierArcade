@@ -34,7 +34,8 @@ scenes/*.messier      one scene per file (JSON)
 scripts/*.ts          the games' rules: one TypeScript script per file
 assets/models/        sample models (a glTF lantern, an OBJ crystal with its .mtl); .meta files hold their ids
 tsconfig.json         lets VS Code type-check the scripts…
-.messier/messier.d.ts …against the types of the 'messier' module (written by the editor)
+.messier/messier.d.ts …against the types of the 'messier' module (written by the editor when it opens the
+                      project, so .gitignore leaves it out)
 ```
 
 Scripts are plain TypeScript classes that import from `'messier'`. Edit them in the editor's Scripts tab or in VS Code:
