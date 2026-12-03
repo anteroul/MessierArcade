@@ -2806,6 +2806,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.1,
@@ -3168,6 +3169,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3249,6 +3251,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3330,6 +3333,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3411,6 +3415,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3492,6 +3497,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3573,6 +3579,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1.4,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3656,6 +3663,7 @@
               0.41999998688697815
             ],
             "radius": 0.41999998688697815,
+            "height": 0.8399999737739563,
             "mass": 0.5,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3791,6 +3799,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 4,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3872,6 +3881,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 4,
             "friction": 0.8,
             "restitution": 0.05,
@@ -3953,6 +3963,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 5.6,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4034,6 +4045,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4115,6 +4127,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4196,6 +4209,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4277,6 +4291,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4358,6 +4373,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4439,6 +4455,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1.4,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4522,6 +4539,7 @@
               0.41999998688697815
             ],
             "radius": 0.41999998688697815,
+            "height": 0.8399999737739563,
             "mass": 0.5,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4657,6 +4675,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4738,6 +4757,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4819,6 +4839,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 2.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4900,6 +4921,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.05,
@@ -4981,6 +5003,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5062,6 +5085,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 1.4,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5145,6 +5169,7 @@
               0.41999998688697815
             ],
             "radius": 0.41999998688697815,
+            "height": 0.8399999737739563,
             "mass": 0.5,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5280,6 +5305,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5361,6 +5387,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5442,6 +5469,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5523,6 +5551,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5604,6 +5633,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5685,6 +5715,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5766,6 +5797,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5847,6 +5879,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -5928,6 +5961,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -6009,6 +6043,7 @@
               0.5
             ],
             "radius": 0.5,
+            "height": 1,
             "mass": 0.8,
             "friction": 0.8,
             "restitution": 0.05,
@@ -6115,6 +6150,7 @@
               2.200000047683716
             ],
             "radius": 3.5,
+            "height": 7,
             "mass": 1,
             "friction": 0.5,
             "restitution": 0.1,
@@ -6758,6 +6794,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
@@ -6841,6 +6878,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
@@ -6924,6 +6962,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
@@ -7007,6 +7046,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
@@ -7090,6 +7130,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
@@ -7173,6 +7214,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
@@ -7256,6 +7298,7 @@
               0.36000001430511475
             ],
             "radius": 0.36000001430511475,
+            "height": 0.7200000286102295,
             "mass": 7,
             "friction": 0.5,
             "restitution": 0.15,
